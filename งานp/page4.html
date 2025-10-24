@@ -1,0 +1,130 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN"
+ "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+<title>หน้าเว็บเสก โลโซ</title>
+
+<style type="text/css">
+body {
+	background-color: #900;
+	margin: 0 160px;
+	font-size: 24px;
+	color: #FFF;
+}
+#apDiv1 {
+	position: absolute;
+	width: 1024px;
+	height: 115px;
+	left: 161px;
+	top: 252px;
+	text-align: center;
+}
+#apDiv8 {
+	position: absolute;
+	width: 591px;
+	height: 417px;
+	left: 388px;
+	top: 290px;
+	z-index: 5;
+}
+#apDiv10, #apDiv11, #apDiv13, #apDiv14, #apDiv15 {
+	position: absolute;
+	width: 200px;
+	height: 80px;
+}
+#apDiv10 { left: 163px; top: 294px; }
+#apDiv11 { left: 162px; top: 379px; }
+#apDiv13 { left: 161px; top: 470px; }
+#apDiv14 { left: 161px; top: 560px; }
+#apDiv15 { left: 159px; top: 648px; }
+</style>
+
+<script type="text/javascript">
+function MM_preloadImages() {
+  var d=document;
+  if(d.images){
+    if(!d.MM_p) d.MM_p=[];
+    var i,j=d.MM_p.length,a=MM_preloadImages.arguments;
+    for(i=0;i<a.length;i++)
+      if (a[i].indexOf("#")!=0){
+        d.MM_p[j]=new Image;
+        d.MM_p[j++].src=a[i];
+      }
+  }
+}
+function MM_swapImgRestore() {
+  var i,x,a=document.MM_sr;
+  for(i=0;a&&i<a.length&&(x=a[i])&&x.oSrc;i++) x.src=x.oSrc;
+}
+function MM_findObj(n, d) {
+  var p,i,x;
+  if(!d) d=document;
+  if((p=n.indexOf("?"))>0&&parent.frames.length) {
+    d=parent.frames[n.substring(p+1)].document;
+    n=n.substring(0,p);
+  }
+  if(!(x=d[n])&&d.all) x=d.all[n];
+  for(i=0;!x&&i<d.forms.length;i++) x=d.forms[i][n];
+  for(i=0;!x&&d.layers&&i<d.layers.length;i++)
+    x=MM_findObj(n,d.layers[i].document);
+  if(!x && d.getElementById) x=d.getElementById(n);
+  return x;
+}
+function MM_swapImage() {
+  var i,j=0,x,a=MM_swapImage.arguments;
+  document.MM_sr=[];
+  for(i=0;i<(a.length-2);i+=3)
+    if ((x=MM_findObj(a[i]))!=null){
+      document.MM_sr[j++]=x;
+      if(!x.oSrc) x.oSrc=x.src;
+      x.src=a[i+2];
+    }
+}
+</script>
+</head>
+
+<body onload="MM_preloadImages('Data06/10.jpg','Data06/8.jpg','Data06/6.jpg','Data06/4.jpg','Data06/2.jpg')">
+
+<img src="Data06/17.jpg" width="1024" height="250" alt="header"/>
+
+<div id="apDiv1">
+  <marquee>ยินดีต้อนรับเข้าสู่เว็บไซต์นำเสนอประวัติของเสก โลโซ เชิญเข้าชมได้เลยครับ</marquee>
+</div>
+
+<!-- ปุ่มเมนู -->
+<div id="apDiv10">
+  <a href="index.html" onmouseout="MM_swapImgRestore()" onmouseover="MM_swapImage('Image3','','Data06/10.jpg',1)">
+    <img src="Data06/9.jpg" width="200" height="80" id="Image3" alt="หน้าแรก"/>
+  </a>
+</div>
+
+<div id="apDiv11">
+  <a href="page1.html" onmouseout="MM_swapImgRestore()" onmouseover="MM_swapImage('Image4','','Data06/8.jpg',1)">
+    <img src="Data06/7.jpg" width="200" height="80" id="Image4" alt="หน้า 1"/>
+  </a>
+</div>
+
+<div id="apDiv13">
+  <a href="page2.html" onmouseout="MM_swapImgRestore()" onmouseover="MM_swapImage('Image5','','Data06/6.jpg',1)">
+    <img src="Data06/5.jpg" width="200" height="80" id="Image5" alt="หน้า 2"/>
+  </a>
+</div>
+
+<div id="apDiv14">
+  <a href="page3.html" onmouseout="MM_swapImgRestore()" onmouseover="MM_swapImage('Image6','','Data06/4.jpg',1)">
+    <img src="Data06/3.jpg" width="200" height="80" id="Image6" alt="หน้า 3"/>
+  </a>
+</div>
+
+<div id="apDiv15">
+  <a href="page4.html" onmouseout="MM_swapImgRestore()" onmouseover="MM_swapImage('Image7','','Data06/2.jpg',1)">
+    <img src="Data06/1.jpg" width="200" height="80" id="Image7" alt="หน้า 4"/>
+  </a>
+</div>
+
+<!-- รูปภาพหลัก -->
+<div id="apDiv8"><img src="Data06/13.jpg" width="704" height="442" /></div>
+
+</body>
+</html>
